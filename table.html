@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Besin Değeri Tablosu | Yemek Tarifleri Portalı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">🍲 <span>NefisLezzetler</span></a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Tarifler</a></li>
+        <li><a href="detail.html" class="nav-link">Tarif Detayı</a></li>
+        <li><a href="table.html" class="nav-link active">Besin Değerleri</a></li>
+        <li><a href="form.html" class="nav-link nav-btn">+ Yeni Tarif Ekle</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero-section hero-compact">
+    <div class="container">
+      <h1 class="hero-title">Besin Değerleri Tablosu</h1>
+      <p class="hero-subtitle">
+        Tariflerin porsiyon başına kalori, protein, karbonhidrat ve yağ değerlerini karşılaştırın.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="stats-strip">
+      <div class="stat-item">
+        <span class="stat-lbl">Toplam Tarif</span>
+        <strong id="stat-total" class="stat-val">0</strong>
+      </div>
+      <div class="stat-item">
+        <span class="stat-lbl">Ortalama Kalori</span>
+        <strong id="stat-avg-cal" class="stat-val">0 kcal</strong>
+      </div>
+      <div class="stat-item">
+        <span class="stat-lbl">En Yüksek Protein</span>
+        <strong id="stat-top-protein" class="stat-val">-</strong>
+      </div>
+      <div class="stat-item">
+        <span class="stat-lbl">En Düşük Kalori</span>
+        <strong id="stat-lowest-cal" class="stat-val">-</strong>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <input type="text" id="table-search" class="search-input" placeholder="Tabloda tarif veya kategori ara...">
+      </div>
+      <div class="table-toolbar-actions">
+        <button type="button" id="reset-btn" class="btn btn-secondary btn-sm">Sıfırla</button>
+        <a href="form.html" class="btn btn-primary btn-sm">+ Yeni Tarif Ekle</a>
+      </div>
+    </div>
+
+    <div class="table-responsive">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Tarif Adı</th>
+            <th>Kategori</th>
+            <th>Porsiyon</th>
+            <th>Kalori (kcal)</th>
+            <th>Protein (g)</th>
+            <th>Karb (g)</th>
+            <th>Yağ (g)</th>
+            <th>İşlem</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div><strong>CEN227 İnternet Programcılığı</strong> — Vize Projesi</div>
+      <div class="footer-links">
+        <a href="index.html">Tarifler</a>
+        <a href="detail.html">Detay</a>
+        <a href="form.html">Tarif Ekle</a>
+        <a href="table.html">Besin Tablosu</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
