@@ -19,10 +19,10 @@
 
 ## 🛠️ Kullanılan Teknolojiler
 
-- **HTML5:** Semantik sayfa yapısı, form ve tablo elemanları.
-- **CSS3:** CSS değişkenleri (`:root`), Flexbox ve Grid yerleşimleri, responsive medya sorguları.
-- **JavaScript (Vanilla ES6+):** Dinamik DOM manipülasyonu, `URLSearchParams` ile sayfalar arası veri aktarımı, `localStorage` ile kalıcı veri saklama (ekleme, listeleme ve silme) ve istemci taraflı form doğrulaması.
-- **Yerel Görseller (`images/`):** 6 başlangıç tarifi için yerel olarak barındırılan yemek fotoğrafları.
+- **HTML5:** Sayfa iskeleti, menü, tarif ekleme formu ve besin değerleri tablosu.
+- **CSS3:** Ortak renk ve stil tanımları, Flexbox/Grid sayfa düzeni ve mobil uyumlu (responsive) tasarım.
+- **JavaScript:** Harici kütüphane kullanmadan tarif listeleme, arama ve kategori filtreleme, sayfalar arası tarif seçimi (`?id=`), tarayıcı hafızasında (`localStorage`) veri saklama ve form kontrolü.
+- **Görseller (`images/`):** Başlangıçtaki 6 tarif için proje klasöründe saklanan yemek fotoğrafları.
 
 ---
 

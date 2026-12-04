@@ -242,7 +242,7 @@ const DEFAULT_RECIPES = [
   }
 ];
 
-// LocalStorage anahtarı (v5: Tüm 6 yemek için Yemek.com stüdyo fotoğrafları)
+// LocalStorage anahtarı
 const STORAGE_KEY = "cen227_recipe_portal_recipes_v5";
 
 /**
